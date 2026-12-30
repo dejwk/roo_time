@@ -1,3 +1,10 @@
+# roo_time 2.2.2
+
+- Upgraded `roo_testing` from 2.7.0 to 3.0.0 for Bazel and CI.
+- Updated ESP32, ESP32-C3, and ESP32-S3 test configurations to use the `IDF_VER` supplied by the selected `roo_testing` platform instead of hard-coding ESP-IDF v6.0.2.
+
+---
+
 # roo_time 2.2.1
 
 - Updated `roo_testing` to 2.7.0 for Bazel and CI.
