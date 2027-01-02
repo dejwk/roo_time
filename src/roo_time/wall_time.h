@@ -1,5 +1,7 @@
 #pragma once
 
+#include <cassert>
+
 #include "roo_time/civil_day.h"
 #include "roo_time/duration.h"
 #include "roo_time/time_of_day.h"

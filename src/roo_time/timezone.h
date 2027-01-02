@@ -1,5 +1,7 @@
 #pragma once
 
+#include <cassert>
+
 #include "roo_time/wall_time.h"
 
 namespace roo_time {
